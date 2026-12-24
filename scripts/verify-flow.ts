@@ -15,7 +15,7 @@ import { resolveClientConfigKey } from "../src/clients/types.js";
  * write the whole document back.
  */
 
-const url = process.env.NEEDMCP_TEST_MCP_URL ?? "https://needmcp.com/mcp";
+const url = process.env.NEEDMCP_TEST_MCP_URL ?? "https://mcp.needmcp.com";
 const key = process.env.NEEDMCP_TEST_KEY ?? "sk-need-TESTKEY";
 
 const opencode = JSON_CLIENTS.find((c) => c.id === "opencode")!;

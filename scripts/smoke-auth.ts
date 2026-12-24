@@ -13,7 +13,7 @@ import { mergeServerEntry, readJsonConfig, writeJsonConfig } from "../src/mcp-wr
 import { JSON_CLIENTS } from "../src/clients/json.js";
 import { CLI_CLIENTS } from "../src/clients/cli.js";
 
-const URL_ = "https://needmcp.com/mcp";
+const URL_ = "https://mcp.needmcp.com";
 const OLD_KEY = "sk-need-OLDKEYOLDKEYOLDKEY";
 
 function assert(cond: boolean, msg: string): void {

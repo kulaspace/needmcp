@@ -12,5 +12,11 @@ export function defaultBaseUrl(): string {
 }
 
 export function defaultMcpUrl(): string {
-  return `${defaultBaseUrl()}/mcp`;
+  if (process.env.NEEDMCP_MCP_URL) {
+    return process.env.NEEDMCP_MCP_URL;
+  }
+  if (process.env.NEEDMCP_BASE_URL) {
+    return `${defaultBaseUrl()}/mcp`;
+  }
+  return "https://mcp.needmcp.com";
 }

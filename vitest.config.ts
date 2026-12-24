@@ -12,7 +12,7 @@ export default defineConfig({
     // test that resolves a default URL. Tests must see a predictable environment.
     env: {
       NEEDMCP_BASE_URL: "https://needmcp.com",
-      NEEDMCP_MCP_URL: "https://needmcp.com/mcp",
+      NEEDMCP_MCP_URL: "https://mcp.needmcp.com",
     },
   },
 });

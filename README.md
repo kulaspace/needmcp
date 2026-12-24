@@ -116,7 +116,7 @@ binaries (`opencode` 1.2.27 and `opencode2` 2.0.32):
   "mcp": {
     "needmcp": {
       "type": "remote",
-      "url": "https://needmcp.com/mcp",
+      "url": "https://mcp.needmcp.com",
       "enabled": true,
       "headers": { "X-API-Key": "sk-need-..." }
     }

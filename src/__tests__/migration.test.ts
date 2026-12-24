@@ -10,7 +10,7 @@ import {
 } from "../mcp-writer.js";
 import { resolveClientConfigKey } from "../clients/types.js";
 
-const url = "https://needmcp.com/mcp";
+const url = "https://mcp.needmcp.com";
 const key = "sk-need-Sgy1p3r25UD4qQErwF2g";
 
 let dir: string;

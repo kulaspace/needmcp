@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.0] - 2026-12-24
+
+### Changed
+
+- **Default MCP endpoint migrated to `https://mcp.needmcp.com`.** New setups now
+  configure the faster dedicated edge endpoint `https://mcp.needmcp.com` by
+  default instead of the legacy `https://needmcp.com/mcp` route (unless
+  overridden via `NEEDMCP_MCP_URL` or `NEEDMCP_BASE_URL`).
+
 ## [1.6.1] - 2026-10-21
 
 ### Fixed

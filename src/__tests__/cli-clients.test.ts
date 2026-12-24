@@ -3,7 +3,7 @@ import { CLI_CLIENTS } from "../clients/cli.js";
 
 describe("Claude Code buildCommand", () => {
   const claude = CLI_CLIENTS.find((c) => c.id === "claude-code")!;
-  const url = "https://needmcp.com/mcp";
+  const url = "https://mcp.needmcp.com";
   const key = "sk-need-Sgy1p3r25UD4qQErwF2g";
 
   it("uses HTTP transport (not stdio)", () => {

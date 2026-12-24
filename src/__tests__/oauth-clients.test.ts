@@ -23,7 +23,7 @@ import {
   zedOAuthEntry,
 } from "../clients/oauth-clients.js";
 
-const url = "https://needmcp.com/mcp";
+const url = "https://mcp.needmcp.com";
 const key = "sk-need-Sgy1p3r25UD4qQErwF2g";
 
 describe("ClientConfig OAuth capability", () => {

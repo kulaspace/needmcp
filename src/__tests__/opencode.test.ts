@@ -14,7 +14,7 @@ import {
   hasJsonComments,
 } from "../mcp-writer.js";
 
-const url = "https://needmcp.com/mcp";
+const url = "https://mcp.needmcp.com";
 const key = "sk-need-Sgy1p3r25UD4qQErwF2g";
 
 const opencode = JSON_CLIENTS.find((c) => c.id === "opencode")!;
@@ -301,7 +301,7 @@ describe("hasJsonComments", () => {
 
   it("does not flag // inside a string value", async () => {
     const f = join(dir, "c.json");
-    await writeFile(f, JSON.stringify({ url: "https://needmcp.com/mcp" }));
+    await writeFile(f, JSON.stringify({ url: "https://mcp.needmcp.com" }));
     expect(await hasJsonComments(f)).toBe(false);
   });
 

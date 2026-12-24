@@ -33,7 +33,7 @@ import {
 const opencode = JSON_CLIENTS.find((c) => c.id === "opencode")!;
 // Defaults to production so the script is meaningful on any machine; override
 // with NEEDMCP_TEST_MCP_URL to point at a local backend.
-const url = process.env.NEEDMCP_TEST_MCP_URL ?? "https://needmcp.com/mcp";
+const url = process.env.NEEDMCP_TEST_MCP_URL ?? "https://mcp.needmcp.com";
 const key = process.env.NEEDMCP_TEST_KEY ?? "sk-need-TESTKEY";
 
 const dir = await mkdtemp(join(tmpdir(), "needmcp-e2e-"));

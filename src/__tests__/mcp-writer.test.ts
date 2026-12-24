@@ -130,25 +130,25 @@ describe("nested config keys", () => {
 describe("buildTomlBlock", () => {
   it("writes http_headers as inline table", () => {
     const block = buildTomlBlock("needmcp", {
-      url: "https://needmcp.com/mcp",
+      url: "https://mcp.needmcp.com",
       http_headers: { "X-API-Key": "sk-need-xxx" },
     });
     expect(block).toContain('[mcp_servers.needmcp]');
-    expect(block).toContain('url = "https://needmcp.com/mcp"');
+    expect(block).toContain('url = "https://mcp.needmcp.com"');
     expect(block).toContain('http_headers = { "X-API-Key" = "sk-need-xxx" }');
     expect(block).not.toContain("[mcp_servers.needmcp.http_headers]");
   });
 
   it("supports legacy headers key", () => {
     const block = buildTomlBlock("needmcp", {
-      url: "https://needmcp.com/mcp",
+      url: "https://mcp.needmcp.com",
       headers: { "X-API-Key": "sk-need-xxx" },
     });
     expect(block).toContain('http_headers = { "X-API-Key" = "sk-need-xxx" }');
   });
 
   it("omits http_headers in guest mode", () => {
-    const block = buildTomlBlock("needmcp", { url: "https://needmcp.com/mcp" });
+    const block = buildTomlBlock("needmcp", { url: "https://mcp.needmcp.com" });
     expect(block).not.toContain("http_headers");
   });
 });
@@ -162,12 +162,12 @@ describe("appendTomlServer", () => {
   it("writes http_headers as inline table", async () => {
     const filePath = await tempFile();
     await appendTomlServer(filePath, "needmcp", {
-      url: "https://needmcp.com/mcp",
+      url: "https://mcp.needmcp.com",
       http_headers: { "X-API-Key": "sk-need-xxx" },
     });
     const raw = await readFile(filePath, "utf-8");
     expect(raw).toContain('[mcp_servers.needmcp]');
-    expect(raw).toContain('url = "https://needmcp.com/mcp"');
+    expect(raw).toContain('url = "https://mcp.needmcp.com"');
     expect(raw).toContain('http_headers = { "X-API-Key" = "sk-need-xxx" }');
     expect(raw).not.toContain("[mcp_servers.needmcp.http_headers]");
   });
@@ -175,12 +175,12 @@ describe("appendTomlServer", () => {
   it("converts existing nested http_headers table to inline table", async () => {
     const filePath = await tempFile();
     await appendTomlServer(filePath, "needmcp", {
-      url: "https://needmcp.com/mcp",
+      url: "https://mcp.needmcp.com",
       http_headers: { "X-API-Key": "sk-need-old" },
     });
 
     await appendTomlServer(filePath, "needmcp", {
-      url: "https://needmcp.com/mcp",
+      url: "https://mcp.needmcp.com",
       http_headers: { "X-API-Key": "sk-need-new" },
     });
 
